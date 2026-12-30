@@ -43,6 +43,10 @@
 - 核心：**TPIC 流程**（Topic→Problem→Idea→Concrete work）、**选题三考虑**、**idea 自检四问**、**实验五要求**、**论文逐节写法**、**审稿人五指标**（Relevance/Originality/Significance/Soundness/Presentation）、**四个误区**、**写作技巧清单**。
 - 金句："问题是科学研究的心脏""论文是做出来的而不是写出来的"。
 
+**《Ten Simple Rules》系列（PLoS Computational Biology，本资料集收 9 篇）**
+- 定位：每篇十条的短文清单。首篇是 Philip E. Bourne 的 [Ten Simple Rules for Getting Published](https://doi.org/10.1371/journal.pcbi.0010057)（2005），全系列见 [PLOS 合集](https://collections.plos.org/collection/ten-simple-rules/)。
+- 本技能用到的主题：发表、基金、审稿、口头报告、海报（完整规则见 `05-writing-publishing.md`）；博士后选择（见 `08-career.md`）；合作（见 `06-advisor-collaboration.md`）。
+
 ## 三、中文生涯指南（研究生最该先读）
 
 **冯长根《研究生如何夯实成功科研生涯的基础》（《科技导报》主编心语）**

@@ -34,7 +34,9 @@ Personal stories provide options, not universal laws. Agreement across books is 
 ## Contents
 
 - `SKILL.md`: stage and problem routing
+- `CHANGELOG.md`: revision history and maintenance notes
 - `references/01-*.md` to `references/13-*.md`: topic guides
+- `references/12-source-map.md`: the 20 sources and what each one covers
 - `references/context-and-policy.md`: experience, consensus, and formal-rule boundary
 - `assets/templates/`: meeting, progress, proposal, submission, and defense templates
 - `evals/`: behavioral cases

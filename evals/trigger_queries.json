@@ -7,6 +7,7 @@
     {"query": "博士后和直接找教职怎么选？", "should_trigger": true},
     {"query": "论文连续被拒，我应该先改研究还是换投稿策略？", "should_trigger": true},
     {"query": "共同一作和署名顺序发生争议，应先核对哪些规则？", "should_trigger": true},
+    {"query": "给这个选题挑毛病，看看有没有创新性。", "should_trigger": false},
     {"query": "帮我推导这个定理。", "should_trigger": false},
     {"query": "从零写一份基金申请书。", "should_trigger": false},
     {"query": "精读这篇关于博士教育的论文。", "should_trigger": false}

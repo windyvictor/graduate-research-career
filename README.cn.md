@@ -29,6 +29,7 @@
 ```text
 graduate-research-career/
 ├── SKILL.md
+├── CHANGELOG.md                          # 修订记录与维护说明
 ├── references/
 │   ├── 01-mindset-and-onboarding.md      # 心态与入学适应
 │   ├── 02-topic-selection.md             # 选题
@@ -41,7 +42,7 @@ graduate-research-career/
 │   ├── 09-quotes.md                      # 前辈金句库
 │   ├── 10-timeline-and-checklists.md     # 时间线与清单
 │   ├── 11-troubleshooting.md             # 常见困境答疑
-│   ├── 12-source-map.md                  # 来源地图
+│   ├── 12-source-map.md                  # 来源清单与原书索引
 │   └── 13-ai-research-training.md        # AI 辅助科研训练与导师检查
 └── assets/templates/
     ├── 周进展报告.md / 导师见面会议程.md
@@ -75,6 +76,7 @@ graduate-research-career/
 | *The Researcher's Bible* | Alan Bundy 等，爱丁堡大学 DAI | 11 种标准陷阱、6 种心理障碍、七阶段研究方法论、viva 六种判决 |
 | *The Art of Scientific Investigation*（《科学之路》） | W. I. B. Beveridge（贝弗里奇） | 直觉产生四条件、机遇与假设、关键实验设计 |
 | 《科研创新的 16 条方法》 | 徐光宪 | 知识框架法、学科交叉法、逆向思维法等 16 条创新方法 |
+| *Ten Simple Rules* 系列（9 篇） | Philip E. Bourne 等，*PLoS Computational Biology* | 发表、基金、审稿、报告、海报、合作与博士后选择的规则清单 |
 | 《做研究与写论文》 | 周志华 | TPIC 流程、选题三考虑、实验五要求、审稿人五指标 |
 
 ### C. 中文生涯指南
